@@ -1,0 +1,6 @@
+{
+    "name": "nection/tauler",
+    "type": "drupal-module",
+    "description": "Mòdul personalitzat tauler",
+    "license": "GPL-2.0-or-later"
+}
